@@ -1,5 +1,13 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <updates>
+	<update version="1.2.1">
+		<files>
+			<file path="Components/LiveSplit.AutoStreamMarker.dll" status="changed" />
+		</files>
+		<changelog>
+			<change>Set UTF-8 encoding on the Twitch web client so non-ASCII text (accents, special characters) is read correctly.</change>
+		</changelog>
+	</update>
 	<update version="1.2.0">
 		<files>
 			<file path="Components/LiveSplit.AutoStreamMarker.dll" status="changed" />

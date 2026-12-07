@@ -22,6 +22,6 @@ namespace LiveSplit.UI.Components
         public string UpdateURL => "https://furious.github.io/LiveSplit.AutoStreamMarker/";
         public string XMLURL => this.UpdateURL + "update.xml";
 
-        public Version Version => Version.Parse("1.2.0");
+        public Version Version => Version.Parse("1.2.1");
     }
 }
