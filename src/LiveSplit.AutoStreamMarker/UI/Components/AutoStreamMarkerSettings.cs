@@ -51,6 +51,7 @@ namespace LiveSplit.UI.Components
             LogOffsetSeconds = "0";
 
             Web = new WebClient();
+            Web.Encoding = Encoding.UTF8;
             Web.Headers.Add("Client-ID", TwitchClientID);
             Web.Headers.Add("Accept", "application/vnd.twitchtv.v5+json");
 
